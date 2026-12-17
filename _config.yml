@@ -1,0 +1,49 @@
+title: 算法大卖场
+logo: /assets/img/logo.jpg
+email: redstormth@live.com
+description: 看看有没有你感兴趣的算法，可以通过email联系我.
+favicon: true
+color-scheme: auto
+
+plugins:
+  - jekyll-sitemap
+  - jekyll-seo-tag
+  - jemoji
+
+platforms:
+  - name: GitHub
+    icon: <i class="fa-brands fa-github"></i>
+    link: https://github.com/SO17K
+  - name: Mail
+    icon: <i class="fa-solid fa-envelope"></i>
+    link: mailto:redstormth@live.com
+  - name: "Wechat: sqfg_0317"
+    icon: <i class="fa-brands fa-weixin"></i>
+    link: "#"
+
+navigation:
+  - name: Home
+    link: ./page/index.html
+  - name: 项目经历
+    link: ./page/jobhistory.html
+  - name: 算法演示
+    link: ./page/algs/alg.html
+    sublist:
+      - name: 2d视觉
+        link: ./page/algs.html#2D-vision
+      - name: 3d视觉
+        link: ./page/algs.html#3D-vision
+      - name: 深度学习
+        link: ./page/algs.html#deeplearn
+      - name: 语音算法
+        link: ./page/algs.html#audio
+  - name: 项目演示
+    link: ./page/project.html
+      - name: 多路并发拉流
+        link: ./page/project.html#2D-vision
+      - name: 3d视觉
+        link: ./page/project.html#3D-vision
+      - name: 深度学习
+        link: ./page/project.html#deeplearn
+      - name: 语音算法
+        link: ./page/project.html#audio
