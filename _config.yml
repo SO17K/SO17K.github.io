@@ -23,28 +23,28 @@ platforms:
 
 navigation:
   - name: Home
-    link: ./page/index.html
+    link: /page/index.html
   - name: 项目经历
-    link: ./page/jobhistory.html
+    link: /page/jobhistory.html
   - name: 算法演示
-    link: ./page/algs/alg.html
+    link: /page/algs/alg.html
     sublist:
       - name: 2d视觉
-        link: ./page/algs.html#2D-vision
+        link: /page/algs.html#2D-vision
       - name: 3d视觉
-        link: ./page/algs.html#3D-vision
+        link: /page/algs.html#3D-vision
       - name: 深度学习
-        link: ./page/algs.html#deeplearn
+        link: /page/algs.html#deeplearn
       - name: 语音算法
-        link: ./page/algs.html#audio
+        link: /page/algs.html#audio
   - name: 项目演示
-    link: ./page/project.html
+    link: /page/project.html
     sublist:
       - name: 多路并发拉流
-        link: ./page/project.html#2D-vision
+        link: /page/project.html#2D-vision
       - name: 3d视觉
-        link: ./page/project.html#3D-vision
+        link: /page/project.html#3D-vision
       - name: 深度学习
-        link: ./page/project.html#deeplearn
+        link: /page/project.html#deeplearn
       - name: 语音算法
-        link: ./page/project.html#audio
+        link: /page/project.html#audio
