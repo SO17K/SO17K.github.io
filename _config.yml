@@ -39,6 +39,7 @@ navigation:
         link: ./page/algs.html#audio
   - name: 项目演示
     link: ./page/project.html
+    sublist:
       - name: 多路并发拉流
         link: ./page/project.html#2D-vision
       - name: 3d视觉
